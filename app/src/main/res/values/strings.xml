@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">বৈঠকখানা</string>
+    <string name="target_url">https://me-seven-beta.vercel.app/</string>
+    <string name="splash_subtitle">বাংলা সোশ্যাল সাইট</string>
+    <string name="exit_prompt">অ্যাপ থেকে বের হতে আবার ব্যাক বাটন চাপুন</string>
+</resources>
